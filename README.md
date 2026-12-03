@@ -1,1 +1,1 @@
-Graduate student working on solvation thermodynamics, cofolding models, and methods in computer aided drug design.
+Graduate student researching the role of water in molecular recognition and the intersection of machine learning and physics.
